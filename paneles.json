@@ -1,0 +1,76 @@
+{
+ "dolar": {
+  "confianza": "media",
+  "fuente": "Cronista (31/12/2026)",
+  "nota": "Última rueda del año. Otros medios muestran MEP ≈1.662 y CCL ≈1.765: verificar. No incluyo el mayorista porque las fuentes no coinciden.",
+  "rows": [
+   {
+    "c": "1.695",
+    "k": "Blue",
+    "v": "1.715"
+   },
+   {
+    "c": "1.605",
+    "k": "Oficial BNA",
+    "v": "1.655"
+   },
+   {
+    "c": "1.652,10",
+    "k": "MEP",
+    "v": "1.664,10"
+   },
+   {
+    "c": "1.744,30",
+    "k": "CCL",
+    "v": "1.763,60"
+   }
+  ],
+  "u": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-jueves-31-de-diciembre-con-el-mep-y-el-ccl/",
+  "updated": "2026-12-31T06:58:00-03:00"
+ },
+ "geo": {
+  "confianza": "baja",
+  "fuente": "Euronews, La Tercera",
+  "items": [
+   {
+    "d": "Euronews (15/12) titula que Venezuela amnistió a más de 1.000 presos políticos. Solo vi el titular, en la portada del día.",
+    "t": "Venezuela: amnistía a presos políticos",
+    "u": "https://es.euronews.com/2026/12/15"
+   },
+   {
+    "d": "El mismo resumen de Euronews (15/12) menciona que la UE está dividida por visados a turistas rusos en plena guerra en Ucrania.",
+    "t": "UE dividida por visados a turistas rusos",
+    "u": "https://es.euronews.com/2026/12/15"
+   },
+   {
+    "d": "Un balance del año de La Tercera dice que Gadi Eisenkot juró como primer ministro el 10/12 y descartó el cambio de régimen en Irán por la fuerza militar. Sin segunda fuente.",
+    "t": "Israel: Eisenkot, primer ministro",
+    "u": "https://www.latercera.com/mundo/noticia/hitos-del-ataque-contra-iran-a-la-caida-de-maduro/"
+   }
+  ],
+  "nota": "No encontré titulares del 29 al 31/12; lo más reciente que pude confirmar es del 10 al 15/12.",
+  "updated": "2026-12-31T06:58:00-03:00"
+ },
+ "crim": {
+  "confianza": "media",
+  "fuente": "Cadena 3 (NA), La Nación, La Capital",
+  "items": [
+   {
+    "d": "Noticias Argentinas (31/12): dos detenidos por el asesinato del comisario retirado de la PFA Marcelo Arizaga en una entradera de septiembre; otros dos ya habían sido detenidos en octubre.",
+    "t": "Comisario retirado: dos nuevos detenidos",
+    "u": "https://www.cadena3.com/noticia/sociedad/dos-detenidos-por-el-homicidio-de-un-comisario-retirado-durante-una-entradera_504211"
+   },
+   {
+    "d": "La Nación (25/12): un efectivo bonaerense en disponibilidad, de 32 años, detenido por presunta venta de armas a delincuentes e integrar una banda de robo; investiga la PFA por orden de una jueza federal de San Martín.",
+    "t": "Policía bonaerense detenido por venta de armas",
+    "u": "https://www.lanacion.com.ar/seguridad/detuvieron-a-un-efectivo-bonaerense-en-disponibilidad-que-vendia-armas-a-delincuentes-e-integraba-nid25122026/"
+   },
+   {
+    "d": "La Capital (23/12): detenidos y secuestro de armas, celulares y droga en barrios de la zona sur de Rosario. Solo vi el titular y un fragmento.",
+    "t": "Allanamientos contra Los Monos (Rosario)",
+    "u": "https://www.lacapital.com.ar/policiales/allanamientos-contra-los-monos-detenidos-y-secuestro-armas-celulares-y-droga-n10299110/amp"
+   }
+  ],
+  "updated": "2026-12-31T06:58:00-03:00"
+ }
+}
